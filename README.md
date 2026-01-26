@@ -1,23 +1,10 @@
-## Undead Be Reborn
+## Wifies
 
-HALLOO!! WELCOME..! sign my [ book! 📖 ](https://3verlove.atabook.org/)
+   ![Profile view counter](https://komarev.com/ghpvc/?username=UndeadBeBorn&color=5c4a6a&style=flat-square&label=SpyGlasses)
+        
+            demiromantic  ┊ any prns ! rex | 
+  
+  sign my [ book! 📖 ](https://3verlove.atabook.org/) !
 
-౨ৎ・ demiromantic 𓆩♡𓆪 ┊ any prns (=^ ◡ ^=)
 
-![image0](https://github.com/user-attachments/assets/1c5efbc0-f256-400c-8197-de2401cf851a)
-
-
-
-HIIII, my names Rex heh.. feel free to interact anytime !!
- 
- i'm usually busy / afk  
-but i'll come back eventually..
-
-──────── ⋆ ⋆ ────────
- !
-
-![Profile view counter](https://komarev.com/ghpvc/?username=UndeadBeBorn&color=cd7777&style=flat-square&label=cheries)
-
-──────── ⋆ ⋆ ────────
-
-thanks for stopping by.. touch grass for me !!
+![image0](Untitled253_20260126013545.png)
